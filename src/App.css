@@ -1,0 +1,138 @@
+.App {
+  min-height: 100vh;
+  background: var(--bg-gradient);
+  padding: 0;
+  position: relative;
+}
+
+.app-header {
+  background: linear-gradient(135deg, rgba(102, 126, 234, 0.95) 0%, rgba(118, 75, 162, 0.95) 100%);
+  padding: 1rem 0;
+  box-shadow: 0 8px 32px rgba(102, 126, 234, 0.25);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  backdrop-filter: blur(20px) saturate(180%);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  display: flex;
+  align-items: center;
+  min-height: 70px;
+}
+
+.header-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+  min-height: 60px;
+}
+
+.header-logo {
+  display: flex;
+  align-items: center;
+  height: 100%;
+  flex-shrink: 0;
+}
+
+.header-logo h1 {
+  color: white;
+  margin: 0;
+  font-size: 1.75rem;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  line-height: 1;
+  display: flex;
+  align-items: center;
+  white-space: nowrap;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  height: 100%;
+  position: relative;
+  flex-shrink: 0;
+  margin-left: auto;
+}
+
+/* RainbowKit ConnectButton 容器对齐 */
+.header-actions > div {
+  display: flex !important;
+  align-items: center !important;
+  height: 100% !important;
+}
+
+.header-actions [data-rk] {
+  font-family: inherit;
+  display: flex !important;
+  align-items: center !important;
+  height: 100% !important;
+}
+
+/* RainbowKit 按钮样式 */
+.header-actions button,
+.header-actions [role="button"] {
+  background: white !important;
+  color: #667eea !important;
+  border: none !important;
+  padding: 0.875rem 2rem !important;
+  border-radius: 16px !important;
+  font-size: 1rem !important;
+  font-weight: 700 !important;
+  cursor: pointer !important;
+  transition: var(--transition) !important;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15) !important;
+  letter-spacing: 0.3px !important;
+  white-space: nowrap !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  height: auto !important;
+  line-height: 1.5 !important;
+  vertical-align: middle !important;
+}
+
+.header-actions button:hover,
+.header-actions [role="button"]:hover {
+  background: #f8f9ff !important;
+  transform: translateY(-3px) scale(1.02) !important;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.2) !important;
+}
+
+.header-actions button:active,
+.header-actions [role="button"]:active {
+  transform: translateY(-1px) scale(0.98) !important;
+}
+
+/* RainbowKit 下拉菜单样式 */
+.header-actions [data-rk] > div {
+  z-index: 1000;
+}
+
+@media (max-width: 768px) {
+  .header-container {
+    padding: 0 1rem;
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .header-logo h1 {
+    font-size: 1.4rem;
+  }
+
+  .header-actions {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .header-actions button {
+    width: 100%;
+    max-width: 300px;
+  }
+}
